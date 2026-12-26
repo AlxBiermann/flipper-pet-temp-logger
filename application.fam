@@ -1,0 +1,11 @@
+App(
+    appid="pet_temp_logger",
+    name="Pet Temp Logger",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="pet_temp_logger_app",
+    stack_size=4096,
+    targets=["f7"],
+    fap_category="Tools",
+    fap_version="1.1",
+    sources=["pet_temp_logger.c", "pet_scenes.c", "pet_reader.c", "pet_signal.c", "pet_store.c", "pet_fdxb.c", "pet_temperature.c", "pet_history.c"],
+)

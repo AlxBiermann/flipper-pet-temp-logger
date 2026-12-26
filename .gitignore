@@ -1,0 +1,7 @@
+.venv/
+.ufbt/
+build/
+dist/
+*.o
+.DS_Store
+.vscode/compile_commands.json
